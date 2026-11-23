@@ -1,7 +1,7 @@
 ```
 Author: yanniszioulis
 Branch: hw4
-Commit: 9c5d327275fe3408dfff0b8565c64204e92686f6
+Commit: d351736c5973a36cd3b43e82a2f5640cf30ce625
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -19,57 +19,11 @@ Commit: 9c5d327275fe3408dfff0b8565c64204e92686f6
 | Homework 4 | Strings processing library | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Run your tests | ✅ |
-|  |  | Inject and build validation tests | ❌ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ✅ |
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Split string | ✅ |
-|  |  | Trim string | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 4 | Strings processing library | Inject and build validation tests</b></summary>
-
-
-**`Status code`** 2
-
-**`stderr`**
-```css
-CMake Error at CMakeLists.txt:25:
-  Parse error.  Expected a newline, got identifier with text
-  "add_subdirectory".
-
-
-gmake: *** [Makefile:716: cmake_check_build_system] Error 1
-
-```
-
-**`stdout`**
-```
--- Configuring incomplete, errors occurred!
-
-```
-
-
---------
-
-</details>
-
-
-<details><summary><b>Homework 4 | Strings processing binaries | Trim string</b></summary>
-
-
-**`Status code`** 127
-
-**`stderr`**
-```css
-/bin/sh: 1: ./build/examples/trim_strings: not found
-
-```
-
-
---------
-
-</details>
-
+|  |  | Trim string | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
